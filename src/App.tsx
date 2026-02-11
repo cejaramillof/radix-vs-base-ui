@@ -1,7 +1,12 @@
 import { ComponentExample } from "@/components/component-example";
+import { TooltipProvider } from "@/components/ui/tooltip";
 
 export function App() {
-return <ComponentExample />;
+  return (
+    <TooltipProvider>
+      <ComponentExample />
+    </TooltipProvider>
+  )
 }
 
 export default App;
